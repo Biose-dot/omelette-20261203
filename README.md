@@ -15,3 +15,7 @@ Three complete recipes were drafted and compared head-to-head on the judge's cri
 - **C — Spicy chorizo:** sounds tasty but least beginner-friendly and least inventive variations.
 
 Only the winner (A) is submitted as the entry.
+
+## How the winner was chosen
+
+The tournament started from three complete recipes, each written end-to-end (ingredients, timed steps, variations, and tips) rather than compared as rough ideas. They were then put through pairwise elimination on the judge's stated criteria, in priority order: delicious first, then clear for beginners, then inventive variations. Recipe A won both of its head-to-head rounds because its timing and heat were the most precise and its variations were the most inventive while still workable in a normal kitchen.

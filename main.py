@@ -1,5 +1,8 @@
 import os
 
+# Why this entry won: classic French-style omelette — the most precise
+# times and heat of the three candidates, with inventive variations that
+# still work in an ordinary kitchen (no special equipment needed).
 ENTRY = """THE GOLDEN 3-EGG OMELETTE (serves 1)
 
 Whisk 3 large eggs, 1 tbsp milk, a pinch of salt and pepper, 20 seconds, until pale and frothy.
